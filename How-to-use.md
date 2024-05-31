@@ -1,6 +1,6 @@
 ## Install package
 Download the wheel from [release](https://github.com/Blue-Sky-Infomation-Factory/Python-Webview2/releases/latest), and then install it.
-```cmd
+```powershell
 pip install bsif_webview2-xxx.whl
 ```
 ## Code example
@@ -9,6 +9,7 @@ from webview import WebViewApplication
 
 # Create an instance of WebViewApplication
 app=WebViewApplication()
+
 # Start the application and navigate to the specified URL
 app.start("https://github.com/")
 ```
@@ -20,8 +21,10 @@ from webview import WebViewApplication, WebViewConfiguration
 configuration=WebViewConfiguration(
     vhost_path="C:\\webview", # path to your local source folder
 )
+
 # Create an instance of WebViewApplication with the specified configuration
 app=WebViewApplication(configuration)
+
 # Start the application and navigate to the local file
 # "webview" is the default virtual host's name, the host's root is your source folder.
 app.start("https://webview/index.html") # URL to your file
