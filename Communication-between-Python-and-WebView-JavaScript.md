@@ -89,4 +89,5 @@ webview.addMessageListener(function(event) {
 
 > **Notes:**
 >
-> `webview.postMessage()` automatically JSON-stringifies the data before sending it to Python. If `TypedArray` data (e.g., Uint8Array, Float32Array) is included, WebView will convert it to a regular array.
+> `webview.postMessage()` automatically JSON-stringifies the data before sending it to Python.
+> If `TypedArray` data (e.g., `Uint8Array`, `Float32Array`) is included, WebView will convert it to a regular array.
