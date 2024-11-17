@@ -1,7 +1,7 @@
 ## Install package
 Download the wheel from [release](https://github.com/Blue-Sky-Infomation-Factory/Python-Webview2/releases/latest), and then install it.
 ```powershell
-pip install bsif_webview2-xxx.whl
+pip install bsif_webview2
 ```
 ## Code example
 ```python
