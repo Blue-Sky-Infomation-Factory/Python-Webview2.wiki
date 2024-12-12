@@ -1,5 +1,5 @@
 ## Install package
-Run following command in terminal.
+Run following command in the terminal.
 ```powershell
 pip install bsif_webview2
 ```
