@@ -1,3 +1,7 @@
+## ⚠ Deprecated
+This document is specifically for versions < 2.0.
+The new version of this document is currently being written.
+
 This package provide 2 ways for communication between Python and WebView JavaScript.
 
 ## Invoking Python API from JavaScript with a Bridge
