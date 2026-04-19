@@ -1,3 +1,7 @@
+## ⚠ Deprecated
+This document is specifically for versions < 2.0.
+The new version of this document is currently being written.
+
 ## Install package
 Run following command in the terminal.
 ```powershell
