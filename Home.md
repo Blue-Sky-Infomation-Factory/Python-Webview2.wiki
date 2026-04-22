@@ -6,6 +6,9 @@ BSIF WebView2 是用于 Python 的基于 Microsoft WebView2 的应用框架。
 
 ## 目录
 
+- [入门](./How-to-use.md)
+- [Python 与 WebView JavaScript 互操作](./Communication-between-Python-and-WebView-JavaScript.md)
+
 ## 依赖
 
 - [Python.NET](https://github.com/pythonnet/pythonnet)

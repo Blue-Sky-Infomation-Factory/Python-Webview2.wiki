@@ -1,36 +1,37 @@
-## ⚠ Deprecated
-This document is specifically for versions < 2.0.
-The new version of this document is currently being written.
+## 安装 Python 包
 
-## Install package
-Run following command in the terminal.
+在终端运行以下命令
 ```powershell
 pip install bsif_webview2
 ```
-Or download the wheel from [release](https://github.com/Blue-Sky-Infomation-Factory/Python-Webview2/releases/latest), and then install it.
-## Code example
+
+## 示例代码
 ```python
-from webview import WebViewApplication
+from bsif_webview import WebViewApplication
 
-# Create an instance of WebViewApplication
-app=WebViewApplication()
+# 创建一个 WebViewApplication 的实例
+app = WebViewApplication()
 
-# Start the application and navigate to the specified URL
-app.start("https://github.com/")
+# 启动应用并导航到指定的 URL
+app.start(initial_uri="https://github.com/")
 ```
-## Serve local source
+## 从本地文件提供 Web 资源
 ```python
-from webview import WebViewApplication, WebViewConfiguration
+from bsif_webview import WebViewApplication, WebViewVirtualHost
 
-# Configuration for serving local files
-configuration=WebViewConfiguration(
-    vhost_path="C:\\webview", # path to your local source folder
+# 用于提供本地文件资源的配置
+v_host = WebViewVirtualHost(
+    src_path="C:\\webview", # 本地资源文件夹的路径
 )
 
-# Create an instance of WebViewApplication with the specified configuration
-app=WebViewApplication(configuration)
+# 创建一个 WebViewApplication 实例并配置虚拟主机
+app = WebViewApplication(
+    virtual_hosts=[v_host]
+)
 
-# Start the application and navigate to the local file
-# "webview" is the default virtual host's name, the host's root is your source folder.
-app.start("https://webview/index.html") # URL to your file
+# 启动应用然后导航至本地文件
+# "webview" 是虚拟主机默认的域名，主机根目录是你的资源文件夹
+app.start(
+    initial_uri="https://webview/index.html" # 文件的 URL
+)
 ```
