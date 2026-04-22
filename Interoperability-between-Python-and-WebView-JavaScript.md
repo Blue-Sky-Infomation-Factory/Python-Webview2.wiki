@@ -49,7 +49,7 @@ index.html
 </html>
 ```
 
-> [!Note] Notes:
+> **Notes:**
 > 
 > - **API Object**:
 > The API object can be a dictionary, module, or other object containing methods.
@@ -81,7 +81,7 @@ async def execute_js_async(js_code):
     print(result)
 ```
 
-> [!Note] Notes:
+> **Notes:**
 > 
 > Your JavaScript code will execute in an isolated context, and variables declared in the code will not appear in the global scope.
 > 
@@ -124,7 +124,7 @@ webview.addEventListener("message", function onMessage(event) {
 });
 ```
 
-> [!Note] Notes:
+> **Notes:**
 > 
 > `webview.postMessage()` will automatically convert data to JSON before sending messages.
 > 
