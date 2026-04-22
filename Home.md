@@ -6,8 +6,8 @@ This project is specifically designed for Windows. If you need to build cross-pl
 
 ## Table of Contents
 
-- [Getting Started](./Getting-Started.md)
-- [Interoperability between Python and WebView JavaScript](./Interoperability-between-Python-and-WebView-JavaScript.md)
+- [Getting Started](./Getting-Started)
+- [Interoperability between Python and WebView JavaScript](./Interoperability-between-Python-and-WebView-JavaScript)
 
 ## Dependencies
 
