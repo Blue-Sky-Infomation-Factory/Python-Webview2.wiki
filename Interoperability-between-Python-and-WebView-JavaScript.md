@@ -5,7 +5,7 @@
 ### 暴露 Python 方法
 
 ```python
-from webview import WebViewApplication, WebViewVirtualHost
+from bsif_webview import WebViewApplication, WebViewVirtualHost
 
 # 定义你想暴露的方法
 def example_function():
