@@ -5,7 +5,7 @@ By configuring the bridge, we can expose specified functions from Python to be c
 ### Expose Python Methods
 
 ```python
-from webview import WebViewApplication, WebViewVirtualHost
+from bsif_webview import WebViewApplication, WebViewVirtualHost
 
 # Define the methods you want to expose
 def example_function():
