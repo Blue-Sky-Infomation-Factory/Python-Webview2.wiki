@@ -30,6 +30,8 @@ app = WebViewApplication(
 app.start("https://webview/index.html")
 ```
 
+### 在 JavaScript 中调用 Python 方法
+
 index.html
 ```html
 <!DOCTYPE html>
