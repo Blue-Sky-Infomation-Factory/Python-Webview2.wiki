@@ -27,7 +27,7 @@ app = WebViewApplication(
 )
 
 # Start the application and navigate to the local file
-app.start("https://webview/index.html")
+app.start(initial_uri="https://webview/index.html")
 ```
 
 ### Call Python Methods from JavaScript
