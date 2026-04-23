@@ -27,7 +27,7 @@ app = WebViewApplication(
 )
 
 # 启动应用并导航至本地文件
-app.start("https://webview/index.html")
+app.start(initial_uri="https://webview/index.html")
 ```
 
 ### 在 JavaScript 中调用 Python 方法
